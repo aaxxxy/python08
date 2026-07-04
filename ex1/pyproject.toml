@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "matrix-data"
+version = "0.1.0"
+description = ""
+authors = ["amolotko"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.13"
+pandas = ">=3.0.3,<4.0.0"
+numpy = ">=2.5.0,<3.0.0"
+matplotlib = ">=3.11.0,<4.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
